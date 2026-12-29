@@ -260,7 +260,7 @@ You need:
 
 - Windows 10 or 11 and an AMD graphics card with a current driver
 - After Effects. Tested on 2025 (25.6); the panel also allows older versions from 17.0, which are untested
-- [TheAnimeScripter](https://github.com/NevermindNilas/TheAnimeScripter) **3.2.0** installed in `%APPDATA%\TheAnimeScripter`. Your TAS installation is only read, never changed
+- [TheAnimeScripter **3.2.0**](https://github.com/NevermindNilas/TheAnimeScripter/releases/tag/v3.2.0) installed in `%APPDATA%\TheAnimeScripter`. Newer versions, such as 3.3.0, do not work yet. Your TAS installation is only read, never changed
 - Disk space: about 2 GB for the engine, about 5 GB more for ROCm, and about 9 GB for all models if you want every one
 
 Then:
@@ -324,7 +324,7 @@ If your layer has effects that must be part of the result, turn on **Settings > 
 |---|---|
 | The panel is not in the menu | Run `install.ps1` again and restart After Effects completely |
 | `TheAnimeScripter was not found` | Install TAS 3.2.0 first |
-| `Patch does not apply` | Your TAS version is not 3.2.0 |
+| `Patch does not apply` | Your TAS version is not 3.2.0. Install [that version](https://github.com/NevermindNilas/TheAnimeScripter/releases/tag/v3.2.0) |
 | The first run is slow | A model is being downloaded or ROCm is compiling kernels. The next run is faster |
 | Out of memory | Lower the quality, pick a smaller model or use a smaller clip |
 | ROCm does not install | Choose **DirectML** in Settings. Background Remover needs ROCm |
