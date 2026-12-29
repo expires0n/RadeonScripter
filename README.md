@@ -260,7 +260,7 @@ You need:
 
 - Windows 10 or 11 and an AMD graphics card with a current driver
 - After Effects. Tested on 2025 (25.6); the panel also allows older versions from 17.0, which are untested
-- [TheAnimeScripter **3.2.0**](https://github.com/NevermindNilas/TheAnimeScripter/releases/tag/v3.2.0) installed in `%APPDATA%\TheAnimeScripter`. Newer versions, such as 3.3.0, do not work yet. Your TAS installation is only read, never changed
+- [TheAnimeScripter **3.2.0**](https://github.com/NevermindNilas/TheAnimeScripter/releases/tag/v3.2.0) installed in `%APPDATA%\TheAnimeScripter`. The engine patches are made for this version; newer ones, such as 3.3.0, have not been tested. Your TAS installation is only read, never changed
 - Disk space: about 2 GB for the engine, about 5 GB more for ROCm, and about 9 GB for all models if you want every one
 
 Then:
