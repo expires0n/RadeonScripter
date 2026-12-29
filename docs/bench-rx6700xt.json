@@ -1,0 +1,457 @@
+{
+ "machine": {
+  "cpu": "AMD Ryzen 5 3600 6-Core Processor",
+  "ramGB": 16,
+  "windows": "10.0.26100",
+  "gpu": "AMD Radeon RX 6700 XT | driver 32.0.21045.35002"
+ },
+ "results": {
+  "upscale/upscale/shufflecugan-rocm": {
+   "frames": 100,
+   "first": 6.5,
+   "second": 7.4,
+   "processing": 2.77
+  },
+  "upscale/upscale/shufflecugan-directml": {
+   "frames": 100,
+   "first": 6.2,
+   "second": 6,
+   "processing": 3.22
+  },
+  "upscale/upscale/shufflecugan-ncnn": {
+   "frames": 100,
+   "first": 11.1,
+   "second": 11,
+   "processing": 8.3
+  },
+  "upscale/upscale/span-rocm": {
+   "frames": 100,
+   "first": 7.9,
+   "second": 8,
+   "processing": 4.19
+  },
+  "upscale/upscale/span-directml": {
+   "frames": 100,
+   "first": 7,
+   "second": 7,
+   "processing": 4.39
+  },
+  "upscale/upscale/span-ncnn": {
+   "frames": 100,
+   "first": 16.8,
+   "second": 16.8,
+   "processing": 14.15
+  },
+  "upscale/upscale/cyte-rocm": {
+   "frames": 100,
+   "first": 3.9,
+   "second": 4.8,
+   "processing": 1.01
+  },
+  "upscale/upscale/cyte-directml": {
+   "frames": 100,
+   "first": 4.5,
+   "second": 4.6,
+   "processing": 1.93
+  },
+  "upscale/upscale/open-proteus-rocm": {
+   "frames": 100,
+   "first": 6.8,
+   "second": 6.8,
+   "processing": 3.82
+  },
+  "upscale/upscale/aniscale2-rocm": {
+   "frames": 100,
+   "first": 6.8,
+   "second": 6.8,
+   "processing": 3.82
+  },
+  "upscale/upscale/rtmosr-rocm": {
+   "frames": 100,
+   "first": 5.4,
+   "second": 6.3,
+   "processing": 1.23
+  },
+  "upscale/upscale/saryn-rocm": {
+   "frames": 100,
+   "first": 6.8,
+   "second": 6.8,
+   "processing": 3.07
+  },
+  "upscale/upscale/fallin_soft-rocm": {
+   "frames": 100,
+   "first": 6.4,
+   "second": 7.3,
+   "processing": 2.76
+  },
+  "upscale/upscale/fallin_strong-rocm": {
+   "frames": 100,
+   "first": 6.3,
+   "second": 7.3,
+   "processing": 2.75
+  },
+  "upscale/upscale/smosr-rocm": {
+   "frames": 100,
+   "first": 8.3,
+   "second": 8.1,
+   "processing": 4.29
+  },
+  "upscale/upscale/adore-directml": {
+   "frames": 100,
+   "first": 5.9,
+   "second": 7.1,
+   "processing": 3.4
+  },
+  "upscale/upscale/artcnn_c4f16-directml": {
+   "frames": 100,
+   "first": 7.8,
+   "second": 7.9,
+   "processing": 5.42
+  },
+  "upscale/upscale/artcnn_c4f32-directml": {
+   "frames": 100,
+   "first": 9.9,
+   "second": 9.1,
+   "processing": 6.4
+  },
+  "upscale/upscale/artcnn_r8f64-directml": {
+   "frames": 100,
+   "first": 14.9,
+   "second": 15.2,
+   "processing": 11.67
+  },
+  "upscale4k/upscale4k/shufflecugan-rocm": {
+   "frames": 100,
+   "first": 14.3,
+   "second": 14.2,
+   "processing": 10.3
+  },
+  "upscale4k/upscale4k/shufflecugan-directml": {
+   "frames": 100,
+   "first": 16.1,
+   "second": 16.1,
+   "processing": 13.13
+  },
+  "upscale4k/upscale4k/span-rocm": {
+   "frames": 100,
+   "first": 24.6,
+   "second": 22,
+   "processing": 17.59
+  },
+  "upscale4k/upscale4k/cyte-rocm": {
+   "frames": 100,
+   "first": 7.4,
+   "second": 6.2,
+   "processing": 3.27
+  },
+  "interpolate/interpolate/rife4.6-rocm": {
+   "frames": 100,
+   "first": 9.7,
+   "second": 7.2,
+   "processing": 2.53
+  },
+  "interpolate/interpolate/rife4.6-directml": {
+   "frames": 100,
+   "first": 8.8,
+   "second": 8.8,
+   "processing": 5.76
+  },
+  "interpolate/interpolate/rife4.6-ncnn": {
+   "frames": 100,
+   "first": 10.3,
+   "second": 8.2,
+   "processing": 4.87
+  },
+  "interpolate/interpolate/rife4.22-lite-rocm": {
+   "frames": 100,
+   "first": 8.8,
+   "second": 6,
+   "processing": 2.74
+  },
+  "interpolate/interpolate/rife4.22-lite-directml": {
+   "frames": 100,
+   "first": 14.9,
+   "second": 10.1,
+   "processing": 6.28
+  },
+  "interpolate/interpolate/rife4.22-lite-ncnn": {
+   "frames": 100,
+   "first": 9.6,
+   "second": 9.6,
+   "processing": 6.51
+  },
+  "interpolate/interpolate/rife4.25-rocm": {
+   "frames": 100,
+   "first": 6.3,
+   "second": 7.1,
+   "processing": 2.82
+  },
+  "interpolate/interpolate/rife4.25-directml": {
+   "frames": 100,
+   "first": 13.7,
+   "second": 9.8,
+   "processing": 6.88
+  },
+  "interpolate/interpolate/rife4.25-lite-rocm": {
+   "frames": 100,
+   "first": 9.4,
+   "second": 6.8,
+   "processing": 2.7
+  },
+  "interpolate/interpolate/rife4.25-heavy-rocm": {
+   "frames": 100,
+   "first": 15.9,
+   "second": 7.8,
+   "processing": 3.6
+  },
+  "interpolate/interpolate/rife_elexor-rocm": {
+   "frames": 100,
+   "first": 10.6,
+   "second": 8.6,
+   "processing": 3.55
+  },
+  "restore/restore/anime1080fixer-rocm": {
+   "frames": 100,
+   "first": 7.5,
+   "second": 6.6,
+   "processing": 2.83
+  },
+  "restore/restore/anime1080fixer-directml": {
+   "frames": 100,
+   "first": 7.6,
+   "second": 7.6,
+   "processing": 5
+  },
+  "restore/restore/deh264_span-rocm": {
+   "frames": 100,
+   "first": 27.4,
+   "second": 23.3,
+   "processing": 19.35
+  },
+  "restore/restore/dehalo-rocm": {
+   "frames": 100,
+   "first": 23,
+   "second": 19,
+   "processing": 15.19
+  },
+  "restore/restore/fastlinedarken-rocm": {
+   "frames": 100,
+   "first": 4.7,
+   "second": 5.8,
+   "processing": 1.83
+  },
+  "restore/restore/linethinner-lite-rocm": {
+   "frames": 100,
+   "first": 6.7,
+   "second": 5.5,
+   "processing": 1.82
+  },
+  "restore/restore/hurrdeblur-rocm": {
+   "frames": 100,
+   "first": 6.7,
+   "second": 6.6,
+   "processing": 2.81
+  },
+  "restore/restore/scunet-rocm": {
+   "frames": 100,
+   "first": 199.5,
+   "second": 257.5,
+   "processing": 252.17
+  },
+  "restore/restore/autocas": {
+   "frames": 100,
+   "first": 25.9,
+   "second": 27,
+   "processing": 23.08
+  },
+  "depth/depth/small_v2-rocm": {
+   "frames": 100,
+   "first": 14.1,
+   "second": 13.8,
+   "processing": 0
+  },
+  "depth/depth/small_v2-directml": {
+   "frames": 100,
+   "first": 13.2,
+   "second": 14,
+   "processing": 0
+  },
+  "depth/depth/limbo_v3-rocm": {
+   "frames": 100,
+   "first": 17.2,
+   "second": 16.8,
+   "processing": 0
+  },
+  "depth/depth/small_v3-rocm": {
+   "frames": 100,
+   "first": 28.6,
+   "second": 16.6,
+   "processing": 0
+  },
+  "depth/depth/base_v3-rocm": {
+   "frames": 100,
+   "first": 67.1,
+   "second": 22.4,
+   "processing": 0
+  },
+  "depth/depth/video_small_v2-rocm": {
+   "frames": 100,
+   "first": 24.5,
+   "second": 22.9,
+   "processing": 0
+  },
+  "depth/depth/video_limbo_v3-rocm": {
+   "frames": 100,
+   "first": 34,
+   "second": 33.7,
+   "processing": 0
+  },
+  "depth/depth/small_v2-rocm medium": {
+   "frames": 100,
+   "first": 25.3,
+   "second": 23.6,
+   "processing": 0
+  },
+  "depth/depth/limbo_v3-rocm medium": {
+   "frames": 100,
+   "first": 21.5,
+   "second": 20.6,
+   "processing": 0
+  },
+  "depth/depth/small_v2-rocm high": {
+   "frames": 100,
+   "first": 74.1,
+   "second": 81.3,
+   "processing": 0
+  },
+  "depth/depth/limbo_v3-rocm high": {
+   "frames": 100,
+   "first": 229.2,
+   "second": 231.5,
+   "processing": 0
+  },
+  "tools/moblur/rife4.6-rocm": {
+   "frames": 100,
+   "first": 29.3,
+   "second": 29.7,
+   "processing": 0
+  },
+  "tools/moblur/rife4.25-rocm": {
+   "frames": 100,
+   "first": 30.1,
+   "second": 29.4,
+   "processing": 0
+  },
+  "tools/moblur/rife4.25-directml": {
+   "frames": 100,
+   "first": 54.3,
+   "second": 55.5,
+   "processing": 0
+  },
+  "tools/obj_detect/yolov9_small-directml": {
+   "frames": 100,
+   "first": 7.1,
+   "second": 7.9,
+   "processing": 0
+  },
+  "tools/obj_detect/yolov9_medium-directml": {
+   "frames": 100,
+   "first": 15,
+   "second": 8,
+   "processing": 0
+  },
+  "tools/obj_detect/yolov9_large-directml": {
+   "frames": 100,
+   "first": 17.5,
+   "second": 8.2,
+   "processing": 0
+  },
+  "tools/stabilize/classic": {
+   "frames": 100,
+   "first": 11.2,
+   "second": 11.1,
+   "processing": 0
+  },
+  "tools/stabilize/dut-rocm": {
+   "frames": 100,
+   "first": 36.8,
+   "second": 36.7,
+   "processing": 0
+  },
+  "tools/dedup/block": {
+   "frames": 100,
+   "first": 8.6,
+   "second": 9,
+   "processing": 0
+  },
+  "tools/dedup/ssim": {
+   "frames": 100,
+   "first": 5.5,
+   "second": 5.6,
+   "processing": 0
+  },
+  "tools/dedup/ssim-rocm": {
+   "frames": 100,
+   "first": 15.7,
+   "second": 8.3,
+   "processing": 0
+  },
+  "tools/dedup/flownets-rocm": {
+   "frames": 100,
+   "first": 12.2,
+   "second": 8.9,
+   "processing": 0
+  },
+  "tools/dedup/vmaf": {
+   "frames": 100,
+   "first": 4.3,
+   "second": 5.3,
+   "processing": 0
+  },
+  "tools/dedup/dedupnet": {
+   "frames": 100,
+   "first": 11,
+   "second": 12.4,
+   "processing": 0
+  },
+  "autoclip/autoclip/maxxvit-directml": {
+   "frames": 750,
+   "first": 18.1,
+   "second": 18.8,
+   "processing": 0
+  },
+  "autoclip/autoclip/transnetv2-rocm": {
+   "frames": 750,
+   "first": 11.9,
+   "second": 9.3,
+   "processing": 0
+  },
+  "autoclip/autoclip/omnishotcut-rocm": {
+   "frames": 750,
+   "first": 32.1,
+   "second": 8.3,
+   "processing": 0
+  },
+  "autoclip/autoclip/pyscenedetect": {
+   "frames": 750,
+   "first": 5.4,
+   "second": 5.9,
+   "processing": 0
+  },
+  "chain/chain/shufflecugan + rife4.25 (ROCm)": {
+   "frames": 100,
+   "first": 12.6,
+   "second": 13.1,
+   "processing": 7.71
+  },
+  "cutout": {
+   "frames": 100,
+   "proxy": 0.6,
+   "drawings": 100,
+   "open": 6,
+   "click": 0.4,
+   "track": 19.6,
+   "cut": 2.7
+  }
+ }
+}

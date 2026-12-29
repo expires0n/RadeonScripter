@@ -1,0 +1,7 @@
+* text=auto
+*.ps1 text eol=crlf
+# host.jsx starts with a BOM, which ExtendScript needs for non-ASCII text: keep its bytes.
+*.jsx -text
+*.png binary
+*.webp binary
+*.gif binary

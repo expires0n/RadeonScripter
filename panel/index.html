@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Radeon Scripter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<header>
+  <h1>Radeon Scripter</h1>
+  <div id="card" data-icon="microchip"><span id="gpu"></span></div>
+</header>
+
+<nav id="tabs">
+  <button data-tab="chain" data-icon="link" class="on">Chain</button>
+  <button data-tab="tool" data-icon="tool">Tools</button>
+  <button data-tab="quick" data-icon="zap">Quick Render</button>
+  <button data-tab="settings" data-icon="cog">Settings</button>
+  <span id="tide" aria-hidden="true"><i></i></span>
+</nav>
+
+<main>
+  <section data-page="chain" class="on">
+    <p class="hint">Steps run from top to bottom. Change the order with the arrows.</p>
+    <div id="stages"></div>
+  </section>
+
+  <section data-page="tool">
+    <div id="tools" class="grid"></div>
+    <div id="toolOptions" class="card open"></div>
+  </section>
+
+  <section data-page="quick">
+    <p class="hint">After Effects renders the work area of the open composition and the Radeon AMF encoder compresses it. Codec and quality come from Settings.</p>
+    <button id="quick" class="primary" data-icon="zap">Render composition</button>
+  </section>
+
+  <section data-page="settings">
+    <label>AMD backend <select id="backend">
+      <option value="directml">DirectML (DirectX 12)</option>
+      <option value="rocm">ROCm (native, fastest)</option>
+      <option value="ncnn">Vulkan (NCNN)</option>
+    </select></label>
+    <label>Encoder <select id="encoder">
+      <option value="h264_amf">H.264 AMF</option>
+      <option value="hevc_amf">HEVC AMF</option>
+      <option value="hevc_amf_10bit">HEVC AMF 10-bit</option>
+      <option value="x264">x264 (CPU)</option>
+      <option value="prores">ProRes 4444 (CPU)</option>
+    </select></label>
+    <label>Quality (QP, lower = better) <input id="quality" type="number" min="0" max="51" value="16"></label>
+    <label>Precision <select id="precision"><option>fp16</option><option>fp32</option></select></label>
+    <label>Output folder <span class="row"><input id="outDir" type="text" placeholder="Project folder"><button id="pickOut" data-icon="folder">Browse</button></span></label>
+    <label class="check"><input id="hideSource" type="checkbox" checked> Hide the source layer when done</label>
+    <label class="check"><input id="forceRender" type="checkbox"> Include effects (render in AE first)</label>
+    <label class="check"><input id="motion" type="checkbox"> Animated theme</label>
+    <button id="getAll" data-icon="file-plus">Download all engines and models</button>
+  </section>
+</main>
+
+<div id="setup" role="dialog" aria-modal="true" aria-labelledby="setupTitle" hidden>
+  <div class="card open">
+    <h2 id="setupTitle">Download everything now?</h2>
+    <p>The tools need AI engines and models. Download all of them now and every tool is ready when you need it. That is about 9 GB of models plus the ROCm engine (several GB), so it can take a while.</p>
+    <p class="warn" data-icon="danger-triangle"><span>If you choose Not now, the engine or model of each feature is downloaded and installed the first time you use it, so that first run takes longer.</span></p>
+    <div class="row"><button id="setupAll" class="primary">Download all</button><button id="setupLater">Not now</button></div>
+  </div>
+</div>
+
+<footer>
+  <div id="status">Ready</div>
+  <div id="bar"><i></i></div>
+  <div class="row">
+    <button id="runLayer" class="primary">Apply to selected layer</button>
+    <button id="runFiles" data-icon="file-plus">Choose files</button>
+    <button id="cancel" data-icon="x" hidden>Cancel</button>
+  </div>
+  <details><summary data-icon="terminal">Log</summary><pre id="log"></pre></details>
+</footer>
+
+<script src="icons.js"></script>
+<script src="methods.js"></script>
+<script src="core.js"></script>
+<script src="cutout.js"></script>
+<script src="fx.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
